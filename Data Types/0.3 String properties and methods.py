@@ -22,6 +22,15 @@ short_name = name[:3]
 new_name = short_name + "ola"
 print(new_name)
 
-name = 'Jezebell'
+name = 'Jebell'
+first_name = name[:2]
+second_name = name[2:]
+short_name = first_name + "ze" + second_name
+print(short_name)
+
+name = 'beray'
+short_name = name[0:2]
+new_name = "ana" + short_name + "lla"
+print(new_name)
 
 
